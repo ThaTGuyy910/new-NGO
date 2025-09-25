@@ -1,0 +1,201 @@
+/* --- GENERAL STYLING --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* --- HEADER & NAVIGATION --- */
+header {
+  background: #006400;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #FFD700; /* gold hover effect */
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  position: relative;
+  text-align: center;
+}
+
+.hero img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  max-width: 90%;
+}
+
+/* --- SECTIONS --- */
+section {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+section h2 {
+  margin-bottom: 1.5rem;
+  color: #006400;
+}
+
+/* --- GRID LAYOUTS --- */
+.causes, .projects {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cause, .project {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  width: 300px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.cause:hover, .project:hover {
+  transform: translateY(-5px);
+}
+
+.cause img, .project img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* --- FORMS --- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+button {
+  background: #006400;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #228B22;
+}
+
+/* --- BANK DETAILS --- */
+.bank-details {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f1f1f1;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  display: inline-block;
+  text-align: left;
+  max-width: 400px;
+}
+
+.bank-details h3 {
+  margin-top: 0;
+  color: #006400;
+}
+
+/* --- MAP & CONTACT --- */
+.map {
+  margin: 20px 0;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* --- RESPONSIVENESS --- */
+@media (max-width: 768px) {
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .causes, .projects {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cause, .project {
+    width: 90%;
+  }
+
+  .hero img {
+    height: 300px;
+  }
+
+  .hero-text {
+    font-size: 0.9rem;
+    padding: 0.8rem;
+  }
+}
